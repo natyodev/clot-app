@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clot: find what's clogging your drive</title>
+<meta name="description" content="Clot is a fast disk space analyzer for Windows, built in Blood.">
+<meta name="theme-color" content="#0a0809">
+<link rel="icon" href="drop.svg" type="image/svg+xml">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html { color-scheme: dark; }
+  body {
+    min-height: 100vh; min-height: 100svh; display: grid; place-items: center; padding: 32px 20px;
+    background: #0a0809; color: #e9e3e1; font: 16px/1.5 "Segoe UI", system-ui, sans-serif;
+  }
+  main { width: 100%; max-width: 720px; }
+  h1 { display: flex; align-items: center; gap: 14px; font-size: 52px; line-height: 1; font-weight: 700; }
+  h1 img { width: 60px; height: 60px; }
+  .what { margin: 18px 0 34px; font-size: 20px; color: #b9afad; }
+
+  /* Two tiles of Clot's own map. */
+  .get { display: grid; grid-template-columns: 1.62fr 1fr; gap: 4px; }
+  .tile { min-height: 176px; padding: 18px 20px; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; }
+  .tile b { font-size: 24px; line-height: 1.2; font-weight: 600; }
+  .tile span { font: 13px/1.5 "Cascadia Mono", Consolas, ui-monospace, monospace; }
+  .windows { background: linear-gradient(135deg, #c8101e, #8a0b16); color: #fff; text-decoration: none; }
+  .windows:hover { background: linear-gradient(135deg, #e01a28, #a30e1a); }
+  .windows:active { background: #8a0b16; }
+  .windows:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+  .mac { background: #1b1718; color: #8f8583; cursor: not-allowed; }
+
+  .note { margin-top: 22px; font-size: 14px; color: #948a89; }
+  .note strong { color: #cfc6c4; font-weight: 600; }
+
+  @media (max-width: 560px) {
+    h1 { font-size: 42px; } h1 img { width: 50px; height: 50px; }
+    .what { font-size: 18px; margin-bottom: 26px; }
+    .get { grid-template-columns: 1fr; }
+    .tile { min-height: 140px; } .mac { min-height: 96px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1><img src="drop.svg" alt="">Clot</h1>
+  <p class="what">Find what's clogging your drive.</p>
+  <div class="get">
+    <a class="tile windows" href="https://github.com/natyodev/clot-app/releases/latest/download/Clot.exe"><b>Download for Windows</b><span>1.8 MB, Windows 10 or 11</span></a>
+    <div class="tile mac" role="link" aria-disabled="true"><b>Download for Mac</b><span>Coming soon</span></div>
+  </div>
+  <p class="note">Clot is new, so Windows may warn you before it opens. Click <strong>More info</strong>, then <strong>Run anyway</strong>.</p>
+</main>
+</body>
+</html>
